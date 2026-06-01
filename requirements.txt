@@ -1,0 +1,21 @@
+# Core orchestration
+langgraph
+langchain
+langchain-google-genai
+langchain-community
+
+# Google AI
+google-generativeai
+
+# Paper fetching
+arxiv
+
+# PDF processing
+pymupdf
+requests
+
+# UI
+streamlit
+
+# Config
+python-dotenv
